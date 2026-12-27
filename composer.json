@@ -18,11 +18,6 @@
   "extra": {
     "liberu": {
       "name": "payment-paddle"
-    },
-    "laravel": {
-      "providers": [
-        "Liberu\\Payment\\Paddle\\PaddlePaymentServiceProvider"
-      ]
     }
   },
   "require-dev": {
